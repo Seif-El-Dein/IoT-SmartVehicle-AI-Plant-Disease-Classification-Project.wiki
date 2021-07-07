@@ -1,1 +1,1 @@
-[file:///C:/Users/Seif-Eldein/Desktop/Smart%20Vehicle.jpeg](file:///C:/Users/Seif-Eldein/Desktop/Smart%20Vehicle.jpeg)
+file:///C:/Users/Seif-Eldein/Desktop/Smart%20Vehicle.jpeg
