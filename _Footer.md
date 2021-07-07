@@ -1,1 +1,0 @@
-file:///C:/Users/Seif-Eldein/Desktop/Smart%20Vehicle.jpeg
