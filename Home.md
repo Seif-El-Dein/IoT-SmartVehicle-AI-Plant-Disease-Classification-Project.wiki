@@ -8,4 +8,8 @@ To avoid the defects of traditional methods of agriculture and to achieve Egypt 
 
 # Smart Vehicle program with GUI. 
 
-![Screenshot (111)](https://user-images.githubusercontent.com/87049198/135352821-7f776a2d-8311-46cc-abc0-0b21bf59658f.png) 
+![Screenshot (111)](https://user-images.githubusercontent.com/87049198/135352821-7f776a2d-8311-46cc-abc0-0b21bf59658f.png)
+
+# Sensors readings using Azure Cloud.
+
+![Screenshot (113)](https://user-images.githubusercontent.com/87049198/135353376-6eb617db-b849-4888-a335-61f0a292e69d.png) 
