@@ -8,6 +8,7 @@ To avoid the defects of traditional methods of agriculture and to achieve Egypt 
 
 # Smart Vehicle program with GUI:
 
+Using Python Tkinter library to implement the program GUI on raspberry pi 4.
 ![Screenshot (111)](https://user-images.githubusercontent.com/87049198/135352821-7f776a2d-8311-46cc-abc0-0b21bf59658f.png)
 
 # Sensors readings using Azure Cloud:
@@ -16,7 +17,7 @@ To avoid the defects of traditional methods of agriculture and to achieve Egypt 
 
 # AI Disease Classification:
 
-Using streamlit library to implement the web application for model deployment  & tensorflow framework to train (Transfer learning) a pretrained DenseNet(DenseNet121).
+Using Python streamlit library to implement the web application for model deployment  & tensorflow framework to train (Transfer learning) a pretrained DenseNet(DenseNet121).
 
 ![Screenshot (132)](https://user-images.githubusercontent.com/87049198/135353327-0afb01ff-9e4d-4129-af98-71a99a33a04b.png)
 ![Screenshot (133)](https://user-images.githubusercontent.com/87049198/135353344-524af28e-a166-4924-ad00-342d93212f4e.png)
