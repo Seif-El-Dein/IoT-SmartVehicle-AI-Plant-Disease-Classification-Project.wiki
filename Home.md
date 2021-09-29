@@ -8,7 +8,7 @@ To avoid the defects of traditional methods of agriculture and to achieve Egypt 
 
 # Smart Vehicle program with GUI:
 
-### Using Python Tkinter library to implement the program GUI on raspberry pi 4, The program is controlled through VNC cloud.
+### Using Python Tkinter library to implement the program GUI on raspberry pi 4, The program is controlled through VNC cloud (Remotely).
 
 ![Screenshot (111)](https://user-images.githubusercontent.com/87049198/135352821-7f776a2d-8311-46cc-abc0-0b21bf59658f.png)
 
