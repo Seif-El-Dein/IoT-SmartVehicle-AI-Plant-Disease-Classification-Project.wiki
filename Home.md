@@ -21,3 +21,7 @@ Using streamlit library to implement the web application for model deployment  &
 ![Screenshot (132)](https://user-images.githubusercontent.com/87049198/135353327-0afb01ff-9e4d-4129-af98-71a99a33a04b.png)
 ![Screenshot (133)](https://user-images.githubusercontent.com/87049198/135353344-524af28e-a166-4924-ad00-342d93212f4e.png)
 ![Screenshot (136)](https://user-images.githubusercontent.com/87049198/135353365-d94af7a2-007e-4e7a-9e75-dd2af33f3d56.png)
+
+Treatment description was added to help users to find the appropriate way to treat the infected plants.
+
+![Screenshot (137)](https://user-images.githubusercontent.com/87049198/135354596-ff69d064-df32-4904-871c-2f8209c96ffb.png)
